@@ -11,7 +11,7 @@ import type { Metadata } from "next"
 export const metadata: Metadata = {
   title: "Commercial Cleaning Services NJ & NY | Professional Janitorial & Facility Maintenance",
   description:
-    "Premier Commercial Cleaning Services in New Jersey and New York. Specialized in Office Cleaning, Window Washing, Carpet Care, and Floor Restoration. Get a free quote.",
+    "Premier Commercial Cleaning Services in New Jersey and New York. Specialized in Office Cleaning, Carpet Care, and Floor Restoration. Get a free quote.",
   openGraph: {
     title: "Commercial Cleaning Services NJ & NY | Premium Cleaning",
     description: "Professional commercial cleaning and janitorial services in New Jersey and New York.",
@@ -112,7 +112,6 @@ export default function HomePage() {
                       serviceType: [
                         "Commercial Cleaning",
                         "Office Cleaning",
-                        "Window Cleaning",
                         "Carpet Cleaning",
                         "Tile and Grout Cleaning",
                         "Restaurant Cleaning",
